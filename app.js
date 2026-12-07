@@ -500,6 +500,13 @@
       });
     }
 
+    var copyMail = $('.js-copy-mail');
+    if (copyMail) {
+      copyMail.addEventListener('click', function () {
+        copyText(EMAIL, 'toast.copied', 'toast.failed');
+      });
+    }
+
 
     /* quick contact modal */
     $$('.js-contact').forEach(function (el) {
