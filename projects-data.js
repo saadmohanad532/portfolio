@@ -469,6 +469,11 @@ const PROJECTS = [
         "type": "image",
         "src": "./assets/reels-gallery.png",
         "cover": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/historyreels/184.png",
+        "cover": false
       }
     ],
     "links": {
