@@ -7,8 +7,7 @@
 (function () {
   'use strict';
 
-  var EMAIL = 'saadmohanad523@gmail.com';
-  var PHONE_DISPLAY = '01014998059';
+  var EMAIL = 'saadmohanad532@gmail.com';
   var LS_KEY = 'ms-lang';
   var TITLES = {
     en: 'Mohanad Saad — Software Engineer | Business Systems & Automated Pipelines Developer',
@@ -501,26 +500,6 @@
       });
     }
 
-    var copyNum = $('.js-copy-num');
-    if (copyNum) {
-      copyNum.addEventListener('click', function () {
-        copyText(PHONE_DISPLAY, 'toast.phone', 'toast.failed');
-      });
-    }
-
-    var copyMail = $('.js-copy-mail');
-    if (copyMail) {
-      copyMail.addEventListener('click', function () {
-        copyText(EMAIL, 'toast.copied', 'toast.failed');
-      });
-    }
-
-    var closeBtn = $('#modalClose');
-    if (closeBtn) closeBtn.addEventListener('click', closeModal);
-
-    modal.addEventListener('click', function (e) {
-      if (e.target.closest('[data-close]')) closeModal();
-    });
 
     /* quick contact modal */
     $$('.js-contact').forEach(function (el) {
