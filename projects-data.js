@@ -100,7 +100,7 @@ const UI = {
 
     'contact.kicker': 'Contact',
     'contact.title': 'Get in touch',
-    'contact.sub': 'For work enquiries or collaboration, reach out via phone, WhatsApp, email, GitHub, or LinkedIn.',
+    'contact.sub': 'For work enquiries or collaboration, reach out by email, GitHub, or LinkedIn.',
     'contact.label': 'Email',
     'contact.copyHint': 'Click to copy',
     'contact.email': 'Email',
@@ -117,22 +117,15 @@ const UI = {
     'modal.noShot': 'System Architecture Preview',
 
     'qcm.title': 'Direct Contact',
-    'qcm.sub': 'Reach me right away — a call, a WhatsApp message, or an email.',
-    'qcm.phone': 'Phone / WhatsApp',
+    'qcm.sub': 'Reach me directly by email, or connect on GitHub and LinkedIn.',
     'qcm.email': 'Email',
-    'qcm.call': 'Call Now',
-    'qcm.wa': 'WhatsApp',
-    'qcm.copyNum': 'Copy Number',
     'qcm.send': 'Send a Message',
     'qcm.copyMail': 'Copy Email',
     'qcm.go': 'Open the direct contact section',
 
-    'contact.call': 'Call Now',
-    'contact.wa': 'WhatsApp',
     'foot.cta': 'Contact Me',
 
     'toast.copied': 'Email copied ✓',
-    'toast.phone': 'Number copied ✓',
     'toast.failed': 'Could not copy — please copy manually'
   },
 
@@ -206,7 +199,7 @@ const UI = {
 
     'contact.kicker': 'تواصل',
     'contact.title': 'للتواصل',
-    'contact.sub': 'للاستفسار عن العمل أو التعاون، تواصل معي عبر الهاتف أو واتساب أو البريد الإلكتروني أو حسابات GitHub وLinkedIn.',
+    'contact.sub': 'للاستفسار عن العمل أو التعاون، تواصل معي عبر البريد الإلكتروني أو حسابات GitHub وLinkedIn.',
     'contact.label': 'البريد الإلكتروني',
     'contact.copyHint': 'اضغط للنسخ',
     'contact.email': 'البريد الإلكتروني',
@@ -223,22 +216,15 @@ const UI = {
     'modal.noShot': 'معاينة البنية المعمارية للنظام',
 
     'qcm.title': 'تواصل مباشر',
-    'qcm.sub': 'تواصل معي فوراً — اتصال هاتفي، رسالة واتساب، أو بريد إلكتروني.',
-    'qcm.phone': 'الهاتف والواتساب',
+    'qcm.sub': 'تواصل معي مباشرة عبر البريد الإلكتروني أو حسابات GitHub وLinkedIn.',
     'qcm.email': 'البريد الإلكتروني',
-    'qcm.call': 'اتصال مباشر',
-    'qcm.wa': 'واتساب',
-    'qcm.copyNum': 'نسخ الرقم',
     'qcm.send': 'إرسال رسالة',
     'qcm.copyMail': 'نسخ البريد الإلكتروني',
     'qcm.go': 'الانتقال إلى قسم التواصل المباشر',
 
-    'contact.call': 'اتصال مباشر',
-    'contact.wa': 'واتساب',
     'foot.cta': 'تواصل معي',
 
     'toast.copied': 'تم نسخ البريد الإلكتروني ✓',
-    'toast.phone': 'تم نسخ الرقم ✓',
     'toast.failed': 'تعذّر النسخ — يُرجى النسخ يدويًا'
   }
 };
