@@ -1,0 +1,14 @@
+# Local-only CMS & private launcher (never publish to GitHub / public web)
+local_admin/
+Manage_Portfolio.vbs
+
+# OS / editor / Python caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.log
