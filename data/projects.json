@@ -58,8 +58,18 @@
     "media": [
       {
         "type": "image",
-        "src": "./assets/media/elsaad-erp/34.png",
+        "src": "./assets/media/elsaad-erp/sales-dashboard.png",
         "cover": true
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/elsaad-erp/navigation-overview.png",
+        "cover": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/elsaad-erp/34.png",
+        "cover": false
       },
       {
         "type": "image",
