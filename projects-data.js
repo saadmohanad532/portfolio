@@ -397,7 +397,23 @@ const PROJECTS = [
       "HTML5 / CSS3 / JS",
       "A4 Print Engine"
     ],
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/media/accounting-suite/photo_2026-12-07_17-08-25.jpg",
+        "cover": true
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/accounting-suite/photo_2026-12-07_17-08-41.jpg",
+        "cover": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/accounting-suite/214.png",
+        "cover": false
+      }
+    ],
     "links": {
       "demo": null,
       "source": null
@@ -484,63 +500,18 @@ const PROJECTS = [
         "type": "image",
         "src": "./assets/media/historyreels/184.png",
         "cover": false
-      }
-    ],
-    "links": {
-      "demo": null,
-      "source": null
-    }
-  },
-  {
-    "id": "stylemix",
-    "order": 4,
-    "visible": true,
-    "category": "automation",
-    "featured": false,
-    "title": {
-      "en": "StyleMixEditor — Modular Programmatic Video Editor",
-      "ar": "محرر الفيديو البرمجي المستقل (StyleMixEditor)"
-    },
-    "summary": {
-      "en": "A modular programmatic editing tool that analyses clip rhythm, BPM and LUFS audio levels, assembles shots, images and audio tracks automatically, and renders at 1080×1920.",
-      "ar": "تطوير أداة مونتاج برمجية معيارية لتحليل إيقاع المقاطع ومستويات الصوت، وتجميع اللقطات والصور والمسارات الصوتية تلقائياً وإخراجها بجودة عالية (1080×1920)."
-    },
-    "bullets": [
-      {
-        "en": "Runs as a standalone CLI/API module or embedded inside larger production pipelines.",
-        "ar": "قابلة للعمل كأداة مستقلة عبر CLI/API أو كوحدة برمجية مدمجة داخل الأنظمة الأخرى."
-      }
-    ],
-    "challenge": {
-      "en": "Assembling clips to a consistent rhythm and exporting vertical 1080×1920 output takes repetitive manual editing work for every new batch of material.",
-      "ar": "تجميع المقاطع بإيقاع متسق وإخراج الفيديو الرأسي بدقة 1080×1920 يتطلب عمل مونتاج يدوي متكرر مع كل دفعة جديدة من المواد."
-    },
-    "flow": [
-      {
-        "en": "Reference edits, raw clips, images and audio tracks are loaded into the analyzer",
-        "ar": "تحميل مقاطع المرجع واللقطات والصور والمسارات الصوتية إلى وحدة التحليل"
       },
       {
-        "en": "FFprobe and NumPy profiling extracts shot durations, BPM and LUFS loudness targets",
-        "ar": "تحليل الإيقاع عبر FFprobe وNumPy لاستخراج مدة اللقطات وسرعة الإيقاع ومستوى الصوت"
+        "type": "image",
+        "src": "./assets/media/historyreels/227.png",
+        "cover": false
       },
       {
-        "en": "The assembler stitches shots, transitions and audio tracks automatically via FFmpeg at 1080×1920",
-        "ar": "وحدة التجميع تدمج اللقطات والمسارات الصوتية وتُخرج الفيديو النهائي بدقة 1080×1920 عبر FFmpeg"
-      },
-      {
-        "en": "Exposes a modular Python CLI/API usable standalone or embedded in external systems",
-        "ar": "توفر واجهة CLI/API معيارية للعمل بشكل مستقل أو مدمج داخل أنظمة الإنتاج الأخرى"
+        "type": "image",
+        "src": "./assets/media/historyreels/226.png",
+        "cover": false
       }
     ],
-    "stack": [
-      "Python 3.11",
-      "FFmpeg / FFprobe",
-      "NumPy",
-      "Audio/Video Processing",
-      "Modular CLI / API"
-    ],
-    "media": [],
     "links": {
       "demo": null,
       "source": null
@@ -548,7 +519,7 @@ const PROJECTS = [
   },
   {
     "id": "api-gateway",
-    "order": 5,
+    "order": 4,
     "visible": true,
     "category": "backend",
     "featured": false,
@@ -609,6 +580,16 @@ const PROJECTS = [
         "type": "image",
         "src": "./assets/mowjih-overview.png",
         "cover": true
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/api-gateway/230.png",
+        "cover": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/api-gateway/228.png",
+        "cover": false
       }
     ],
     "links": {
@@ -618,7 +599,7 @@ const PROJECTS = [
   },
   {
     "id": "masterpc",
-    "order": 6,
+    "order": 5,
     "visible": true,
     "category": "automation",
     "featured": false,
@@ -630,12 +611,6 @@ const PROJECTS = [
       "en": "An automation agent for Windows that runs silently in the background via VBScript: managing coding tasks, running automated Pytest checks, and keeping backups.",
       "ar": "تطوير وكيل أتمتة لنظام Windows يعمل بصمت في الخلفية عبر VBScript لإدارة المهام البرمجية، وتشغيل الاختبارات تلقائياً، وحفظ النسخ الاحتياطية."
     },
-    "bullets": [
-      {
-        "en": "Remote control and live system monitoring panel over Telegram and Telethon with persistent SQLite job queues.",
-        "ar": "لوحة تحكم ومراقبة لحظية عبر Telegram وTelethon مع قائمة مهام دائمة في قاعدة بيانات SQLite."
-      }
-    ],
     "challenge": {
       "en": "Watching over a desktop coding machine — tasks, tests, backups — requires someone physically present or manual checks at fixed times.",
       "ar": "الإشراف على جهاز العمل البرمجي — المهام والاختبارات والنسخ الاحتياطي — يتطلب وجود شخص فعلياً أو فحوصات يدوية في مواعيد محددة."
@@ -658,6 +633,12 @@ const PROJECTS = [
         "ar": "لوحة Telegram وTelethon تمنح التحكم والمراقبة اللحظية عن بُعد من أي مكان"
       }
     ],
+    "bullets": [
+      {
+        "en": "Remote control and live system monitoring panel over Telegram and Telethon with persistent SQLite job queues.",
+        "ar": "لوحة تحكم ومراقبة لحظية عبر Telegram وTelethon مع قائمة مهام دائمة في قاعدة بيانات SQLite."
+      }
+    ],
     "stack": [
       "Python 3.11",
       "Windows Automation",
@@ -668,7 +649,23 @@ const PROJECTS = [
       "VBScript",
       "Automated Testing (Pytest)"
     ],
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/media/masterpc/Gemini_Generated_Image_7z67j27z67j27z67.jpg",
+        "cover": true
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/masterpc/photo_2026-12-07_17-42-05111.jpg",
+        "cover": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/media/masterpc/photo_2026-12-07_17-42-15222.jpg",
+        "cover": false
+      }
+    ],
     "links": {
       "demo": null,
       "source": null
@@ -676,8 +673,8 @@ const PROJECTS = [
   },
   {
     "id": "transport-manager",
-    "order": 7,
-    "visible": true,
+    "order": 6,
+    "visible": false,
     "category": "desktop",
     "featured": false,
     "title": {

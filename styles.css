@@ -1021,15 +1021,18 @@ html[lang="ar"] .lang__opt[data-lang="ar"] { color: var(--gold); }
 .modal {
   position: fixed;
   inset: 0;
-  z-index: 80;
+  z-index: 200;
   display: grid;
   place-items: center;
   padding: clamp(12px, 3vw, 40px);
+  pointer-events: auto;
 }
 .modal[hidden] { display: none; }
 .modal__backdrop {
   position: absolute;
   inset: 0;
+  z-index: 1;
+  pointer-events: auto;
   background: rgba(6, 7, 9, 0.78);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
@@ -1037,6 +1040,8 @@ html[lang="ar"] .lang__opt[data-lang="ar"] { color: var(--gold); }
 }
 .modal__dialog {
   position: relative;
+  z-index: 2;
+  pointer-events: auto;
   width: min(960px, 100%);
   max-height: min(88vh, 900px);
   overflow-y: auto;
@@ -1051,7 +1056,8 @@ html[lang="ar"] .lang__opt[data-lang="ar"] { color: var(--gold); }
   position: absolute;
   inset-block-start: 16px;
   inset-inline-end: 16px;
-  z-index: 2;
+  z-index: 20;
+  pointer-events: auto;
   width: 38px;
   height: 38px;
   display: grid;
@@ -1062,6 +1068,7 @@ html[lang="ar"] .lang__opt[data-lang="ar"] { color: var(--gold); }
   color: var(--ink);
   transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
 }
+.modal__close svg { pointer-events: none; }
 .modal__close:hover { border-color: var(--gold); color: var(--gold); }
 
 .modal__body { padding: clamp(24px, 4vw, 44px); }
@@ -1181,6 +1188,8 @@ html[lang="ar"] .cs__vthumb { font-family: var(--font-ar); }
 
 .qcm__dialog {
   position: relative;
+  z-index: 2;
+  pointer-events: auto;
   width: min(560px, 100%);
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1288,7 +1297,7 @@ html[lang="ar"] .cs__vthumb { font-family: var(--font-ar); }
   position: fixed;
   inset-block-end: 26px;
   inset-inline: 0;
-  z-index: 90;
+  z-index: 250;
   width: fit-content;
   max-width: calc(100vw - 32px);
   margin-inline: auto;
